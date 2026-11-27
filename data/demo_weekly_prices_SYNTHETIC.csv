@@ -1,0 +1,1041 @@
+date,commodity_group,commodity,unit,low_price,high_price,prevailing_price
+2024-06-27,Lowland Vegetables,Tomato,kg,65.2,79.7,72.45
+2024-07-04,Lowland Vegetables,Tomato,kg,62.68,76.6,69.64
+2024-07-11,Lowland Vegetables,Tomato,kg,65.3,79.81,72.55
+2024-07-18,Lowland Vegetables,Tomato,kg,68.59,83.83,76.21
+2024-07-25,Lowland Vegetables,Tomato,kg,63.24,77.3,70.27
+2024-08-01,Lowland Vegetables,Tomato,kg,60.01,73.35,66.68
+2024-08-08,Lowland Vegetables,Tomato,kg,60.71,74.2,67.45
+2024-08-15,Lowland Vegetables,Tomato,kg,60.16,73.52,66.84
+2024-08-22,Lowland Vegetables,Tomato,kg,60.37,73.79,67.08
+2024-08-29,Lowland Vegetables,Tomato,kg,58.32,71.28,64.8
+2024-09-05,Lowland Vegetables,Tomato,kg,60.86,74.38,67.62
+2024-09-12,Lowland Vegetables,Tomato,kg,63.16,77.2,70.18
+2024-09-19,Lowland Vegetables,Tomato,kg,63.43,77.53,70.48
+2024-09-26,Lowland Vegetables,Tomato,kg,66.76,81.6,74.18
+2024-10-03,Lowland Vegetables,Tomato,kg,68.15,83.29,75.72
+2024-10-10,Lowland Vegetables,Tomato,kg,65.48,80.03,72.75
+2024-10-17,Lowland Vegetables,Tomato,kg,66.43,81.19,73.81
+2024-10-24,Lowland Vegetables,Tomato,kg,63.43,77.53,70.48
+2024-10-31,Lowland Vegetables,Tomato,kg,65.75,80.36,73.05
+2024-11-07,Lowland Vegetables,Tomato,kg,65.3,79.82,72.56
+2024-11-14,Lowland Vegetables,Tomato,kg,64.43,78.75,71.59
+2024-11-21,Lowland Vegetables,Tomato,kg,62.14,75.94,69.04
+2024-11-28,Lowland Vegetables,Tomato,kg,65.24,79.74,72.49
+2024-12-05,Lowland Vegetables,Tomato,kg,64.37,78.67,71.52
+2024-12-12,Lowland Vegetables,Tomato,kg,62.7,76.64,69.67
+2024-12-19,Lowland Vegetables,Tomato,kg,61.28,74.9,68.09
+2024-12-26,Lowland Vegetables,Tomato,kg,62.31,76.15,69.23
+2025-01-02,Lowland Vegetables,Tomato,kg,62.88,76.86,69.87
+2025-01-09,Lowland Vegetables,Tomato,kg,63.61,77.75,70.68
+2025-01-16,Lowland Vegetables,Tomato,kg,64.41,78.73,71.57
+2025-01-23,Lowland Vegetables,Tomato,kg,70.46,86.12,78.29
+2025-01-30,Lowland Vegetables,Tomato,kg,68.75,84.03,76.39
+2025-02-06,Lowland Vegetables,Tomato,kg,66.81,81.65,74.23
+2025-02-13,Lowland Vegetables,Tomato,kg,64.07,78.31,71.19
+2025-02-20,Lowland Vegetables,Tomato,kg,65.58,80.16,72.87
+2025-02-27,Lowland Vegetables,Tomato,kg,68.74,84.02,76.38
+2025-03-06,Lowland Vegetables,Tomato,kg,68.18,83.34,75.76
+2025-03-13,Lowland Vegetables,Tomato,kg,65.51,80.07,72.79
+2025-03-20,Lowland Vegetables,Tomato,kg,63.05,77.06,70.05
+2025-03-27,Lowland Vegetables,Tomato,kg,64.89,79.31,72.1
+2025-04-03,Lowland Vegetables,Tomato,kg,67.13,82.05,74.59
+2025-04-10,Lowland Vegetables,Tomato,kg,68.88,84.18,76.53
+2025-04-17,Lowland Vegetables,Tomato,kg,66.99,81.87,74.43
+2025-04-24,Lowland Vegetables,Tomato,kg,67.9,82.98,75.44
+2025-05-01,Lowland Vegetables,Tomato,kg,68.51,83.73,76.12
+2025-05-08,Lowland Vegetables,Tomato,kg,69.5,84.94,77.22
+2025-05-15,Lowland Vegetables,Tomato,kg,72.65,88.79,80.72
+2025-05-22,Lowland Vegetables,Tomato,kg,73.8,90.2,82.0
+2025-05-29,Lowland Vegetables,Tomato,kg,76.56,93.58,85.07
+2025-06-05,Lowland Vegetables,Tomato,kg,77.31,94.49,85.9
+2025-06-12,Lowland Vegetables,Tomato,kg,78.86,96.38,87.62
+2025-06-19,Lowland Vegetables,Tomato,kg,81.71,99.87,90.79
+2025-06-26,Lowland Vegetables,Tomato,kg,77.09,94.22,85.65
+2025-07-03,Lowland Vegetables,Tomato,kg,76.54,93.54,85.04
+2025-07-10,Lowland Vegetables,Tomato,kg,75.47,92.23,83.85
+2025-07-17,Lowland Vegetables,Tomato,kg,73.84,90.24,82.04
+2025-07-24,Lowland Vegetables,Tomato,kg,73.41,89.73,81.57
+2025-07-31,Lowland Vegetables,Tomato,kg,79.01,96.57,87.79
+2025-08-07,Lowland Vegetables,Tomato,kg,76.43,93.41,84.92
+2025-08-14,Lowland Vegetables,Tomato,kg,80.24,98.07,89.15
+2025-08-21,Lowland Vegetables,Tomato,kg,74.72,91.32,83.02
+2025-08-28,Lowland Vegetables,Tomato,kg,73.88,90.3,82.09
+2025-09-04,Lowland Vegetables,Tomato,kg,74.65,91.23,82.94
+2025-09-11,Lowland Vegetables,Tomato,kg,76.81,93.87,85.34
+2025-09-18,Lowland Vegetables,Tomato,kg,79.41,97.05,88.23
+2025-09-25,Lowland Vegetables,Tomato,kg,82.33,100.63,91.48
+2025-10-02,Lowland Vegetables,Tomato,kg,81.01,99.01,90.01
+2025-10-09,Lowland Vegetables,Tomato,kg,79.24,96.84,88.04
+2025-10-16,Lowland Vegetables,Tomato,kg,82.18,100.44,91.31
+2025-10-23,Lowland Vegetables,Tomato,kg,81.23,99.29,90.26
+2025-10-30,Lowland Vegetables,Tomato,kg,76.42,93.4,84.91
+2025-11-06,Lowland Vegetables,Tomato,kg,72.29,88.35,80.32
+2025-11-13,Lowland Vegetables,Tomato,kg,69.01,84.35,76.68
+2025-11-20,Lowland Vegetables,Tomato,kg,70.16,85.76,77.96
+2025-11-27,Lowland Vegetables,Tomato,kg,70.18,85.78,77.98
+2025-12-04,Lowland Vegetables,Tomato,kg,71.92,87.9,79.91
+2025-12-11,Lowland Vegetables,Tomato,kg,70.06,85.64,77.85
+2025-12-18,Lowland Vegetables,Tomato,kg,70.06,85.64,77.85
+2025-12-25,Lowland Vegetables,Tomato,kg,71.55,87.45,79.5
+2026-01-01,Lowland Vegetables,Tomato,kg,70.05,85.61,77.83
+2026-01-08,Lowland Vegetables,Tomato,kg,70.99,86.77,78.88
+2026-01-15,Lowland Vegetables,Tomato,kg,68.44,83.64,76.04
+2026-01-22,Lowland Vegetables,Tomato,kg,66.89,81.75,74.32
+2026-01-29,Lowland Vegetables,Tomato,kg,65.34,79.86,72.6
+2026-02-05,Lowland Vegetables,Tomato,kg,61.56,75.24,68.4
+2026-02-12,Lowland Vegetables,Tomato,kg,62.6,76.52,69.56
+2026-02-19,Lowland Vegetables,Tomato,kg,61.02,74.58,67.8
+2026-02-26,Lowland Vegetables,Tomato,kg,60.83,74.35,67.59
+2026-03-05,Lowland Vegetables,Tomato,kg,61.97,75.75,68.86
+2026-03-12,Lowland Vegetables,Tomato,kg,63.1,77.12,70.11
+2026-03-19,Lowland Vegetables,Tomato,kg,64.94,79.37,72.15
+2026-03-26,Lowland Vegetables,Tomato,kg,64.61,78.97,71.79
+2026-04-02,Lowland Vegetables,Tomato,kg,63.42,77.52,70.47
+2026-04-09,Lowland Vegetables,Tomato,kg,63.28,77.34,70.31
+2026-04-16,Lowland Vegetables,Tomato,kg,58.78,71.84,65.31
+2026-04-23,Lowland Vegetables,Tomato,kg,55.23,67.51,61.37
+2026-04-30,Lowland Vegetables,Tomato,kg,52.24,63.86,58.05
+2026-05-07,Lowland Vegetables,Tomato,kg,50.18,61.33,55.75
+2026-05-14,Lowland Vegetables,Tomato,kg,51.34,62.76,57.05
+2026-05-21,Lowland Vegetables,Tomato,kg,49.58,60.6,55.09
+2026-05-28,Lowland Vegetables,Tomato,kg,49.04,59.94,54.49
+2026-06-04,Lowland Vegetables,Tomato,kg,52.34,63.98,58.16
+2026-06-11,Lowland Vegetables,Tomato,kg,51.87,63.39,57.63
+2026-06-18,Lowland Vegetables,Tomato,kg,54.0,66.0,60.0
+2024-06-27,Spices,"Red Onion, Local",kg,119.92,146.58,133.25
+2024-07-04,Spices,"Red Onion, Local",kg,119.69,146.29,132.99
+2024-07-11,Spices,"Red Onion, Local",kg,115.5,141.16,128.33
+2024-07-18,Spices,"Red Onion, Local",kg,114.54,140.0,127.27
+2024-07-25,Spices,"Red Onion, Local",kg,119.75,146.36,133.05
+2024-08-01,Spices,"Red Onion, Local",kg,111.47,136.25,123.86
+2024-08-08,Spices,"Red Onion, Local",kg,114.33,139.73,127.03
+2024-08-15,Spices,"Red Onion, Local",kg,116.15,141.97,129.06
+2024-08-22,Spices,"Red Onion, Local",kg,113.59,138.83,126.21
+2024-08-29,Spices,"Red Onion, Local",kg,106.84,130.58,118.71
+2024-09-05,Spices,"Red Onion, Local",kg,107.51,131.4,119.45
+2024-09-12,Spices,"Red Onion, Local",kg,105.2,128.58,116.89
+2024-09-19,Spices,"Red Onion, Local",kg,106.44,130.1,118.27
+2024-09-26,Spices,"Red Onion, Local",kg,106.6,130.28,118.44
+2024-10-03,Spices,"Red Onion, Local",kg,114.52,139.96,127.24
+2024-10-10,Spices,"Red Onion, Local",kg,113.14,138.28,125.71
+2024-10-17,Spices,"Red Onion, Local",kg,107.81,131.77,119.79
+2024-10-24,Spices,"Red Onion, Local",kg,108.36,132.44,120.4
+2024-10-31,Spices,"Red Onion, Local",kg,109.04,133.27,121.15
+2024-11-07,Spices,"Red Onion, Local",kg,115.39,141.03,128.21
+2024-11-14,Spices,"Red Onion, Local",kg,119.2,145.68,132.44
+2024-11-21,Spices,"Red Onion, Local",kg,120.44,147.2,133.82
+2024-11-28,Spices,"Red Onion, Local",kg,127.85,156.26,142.05
+2024-12-05,Spices,"Red Onion, Local",kg,120.38,147.14,133.76
+2024-12-12,Spices,"Red Onion, Local",kg,116.16,141.98,129.07
+2024-12-19,Spices,"Red Onion, Local",kg,110.63,135.21,122.92
+2024-12-26,Spices,"Red Onion, Local",kg,107.92,131.9,119.91
+2025-01-02,Spices,"Red Onion, Local",kg,100.71,123.09,111.9
+2025-01-09,Spices,"Red Onion, Local",kg,102.89,125.75,114.32
+2025-01-16,Spices,"Red Onion, Local",kg,101.16,123.64,112.4
+2025-01-23,Spices,"Red Onion, Local",kg,94.06,114.96,104.51
+2025-01-30,Spices,"Red Onion, Local",kg,89.31,109.15,99.23
+2025-02-06,Spices,"Red Onion, Local",kg,90.05,110.07,100.06
+2025-02-13,Spices,"Red Onion, Local",kg,93.04,113.72,103.38
+2025-02-20,Spices,"Red Onion, Local",kg,101.33,123.85,112.59
+2025-02-27,Spices,"Red Onion, Local",kg,115.1,140.68,127.89
+2025-03-06,Spices,"Red Onion, Local",kg,116.92,142.9,129.91
+2025-03-13,Spices,"Red Onion, Local",kg,111.58,136.38,123.98
+2025-03-20,Spices,"Red Onion, Local",kg,101.25,123.75,112.5
+2025-03-27,Spices,"Red Onion, Local",kg,102.43,125.19,113.81
+2025-04-03,Spices,"Red Onion, Local",kg,98.79,120.75,109.77
+2025-04-10,Spices,"Red Onion, Local",kg,97.09,118.67,107.88
+2025-04-17,Spices,"Red Onion, Local",kg,94.65,115.69,105.17
+2025-04-24,Spices,"Red Onion, Local",kg,94.34,115.3,104.82
+2025-05-01,Spices,"Red Onion, Local",kg,99.34,121.42,110.38
+2025-05-08,Spices,"Red Onion, Local",kg,100.49,122.83,111.66
+2025-05-15,Spices,"Red Onion, Local",kg,100.3,122.58,111.44
+2025-05-22,Spices,"Red Onion, Local",kg,96.27,117.67,106.97
+2025-05-29,Spices,"Red Onion, Local",kg,89.84,109.8,99.82
+2025-06-05,Spices,"Red Onion, Local",kg,88.48,108.14,98.31
+2025-06-12,Spices,"Red Onion, Local",kg,88.88,108.63,98.75
+2025-06-19,Spices,"Red Onion, Local",kg,96.93,118.47,107.7
+2025-06-26,Spices,"Red Onion, Local",kg,98.21,120.03,109.12
+2025-07-03,Spices,"Red Onion, Local",kg,103.39,126.37,114.88
+2025-07-10,Spices,"Red Onion, Local",kg,101.82,124.44,113.13
+2025-07-17,Spices,"Red Onion, Local",kg,97.2,118.8,108.0
+2025-07-24,Spices,"Red Onion, Local",kg,93.68,114.5,104.09
+2025-07-31,Spices,"Red Onion, Local",kg,91.24,111.52,101.38
+2025-08-07,Spices,"Red Onion, Local",kg,100.99,123.43,112.21
+2025-08-14,Spices,"Red Onion, Local",kg,97.82,119.56,108.69
+2025-08-21,Spices,"Red Onion, Local",kg,102.04,124.72,113.38
+2025-08-28,Spices,"Red Onion, Local",kg,98.34,120.2,109.27
+2025-09-04,Spices,"Red Onion, Local",kg,102.86,125.72,114.29
+2025-09-11,Spices,"Red Onion, Local",kg,104.89,128.19,116.54
+2025-09-18,Spices,"Red Onion, Local",kg,104.28,127.46,115.87
+2025-09-25,Spices,"Red Onion, Local",kg,104.14,127.28,115.71
+2025-10-02,Spices,"Red Onion, Local",kg,101.07,123.53,112.3
+2025-10-09,Spices,"Red Onion, Local",kg,102.99,125.87,114.43
+2025-10-16,Spices,"Red Onion, Local",kg,100.68,123.06,111.87
+2025-10-23,Spices,"Red Onion, Local",kg,95.0,116.11,105.55
+2025-10-30,Spices,"Red Onion, Local",kg,89.35,109.21,99.28
+2025-11-06,Spices,"Red Onion, Local",kg,89.65,109.57,99.61
+2025-11-13,Spices,"Red Onion, Local",kg,95.75,117.03,106.39
+2025-11-20,Spices,"Red Onion, Local",kg,95.89,117.21,106.55
+2025-11-27,Spices,"Red Onion, Local",kg,94.8,115.86,105.33
+2025-12-04,Spices,"Red Onion, Local",kg,95.39,116.59,105.99
+2025-12-11,Spices,"Red Onion, Local",kg,100.47,122.79,111.63
+2025-12-18,Spices,"Red Onion, Local",kg,100.75,123.13,111.94
+2025-12-25,Spices,"Red Onion, Local",kg,98.19,120.01,109.1
+2026-01-01,Spices,"Red Onion, Local",kg,102.46,125.22,113.84
+2026-01-08,Spices,"Red Onion, Local",kg,103.71,126.75,115.23
+2026-01-15,Spices,"Red Onion, Local",kg,110.37,134.89,122.63
+2026-01-22,Spices,"Red Onion, Local",kg,110.55,135.11,122.83
+2026-01-29,Spices,"Red Onion, Local",kg,103.97,127.07,115.52
+2026-02-05,Spices,"Red Onion, Local",kg,97.21,118.81,108.01
+2026-02-12,Spices,"Red Onion, Local",kg,104.17,127.31,115.74
+2026-02-19,Spices,"Red Onion, Local",kg,112.07,136.97,124.52
+2026-02-26,Spices,"Red Onion, Local",kg,110.75,135.37,123.06
+2026-03-05,Spices,"Red Onion, Local",kg,108.53,132.65,120.59
+2026-03-12,Spices,"Red Onion, Local",kg,115.66,141.36,128.51
+2026-03-19,Spices,"Red Onion, Local",kg,109.9,134.32,122.11
+2026-03-26,Spices,"Red Onion, Local",kg,105.52,128.96,117.24
+2026-04-02,Spices,"Red Onion, Local",kg,108.67,132.81,120.74
+2026-04-09,Spices,"Red Onion, Local",kg,106.89,130.65,118.77
+2026-04-16,Spices,"Red Onion, Local",kg,107.09,130.89,118.99
+2026-04-23,Spices,"Red Onion, Local",kg,106.62,130.32,118.47
+2026-04-30,Spices,"Red Onion, Local",kg,108.67,132.81,120.74
+2026-05-07,Spices,"Red Onion, Local",kg,116.29,142.13,129.21
+2026-05-14,Spices,"Red Onion, Local",kg,117.36,143.44,130.4
+2026-05-21,Spices,"Red Onion, Local",kg,121.51,148.51,135.01
+2026-05-28,Spices,"Red Onion, Local",kg,111.48,136.26,123.87
+2026-06-04,Spices,"Red Onion, Local",kg,111.98,136.86,124.42
+2026-06-11,Spices,"Red Onion, Local",kg,108.56,132.68,120.62
+2026-06-18,Spices,"Red Onion, Local",kg,103.5,126.5,115.0
+2024-06-27,Fish,Tilapia,kg,142.63,174.33,158.48
+2024-07-04,Fish,Tilapia,kg,142.71,174.43,158.57
+2024-07-11,Fish,Tilapia,kg,146.39,178.93,162.66
+2024-07-18,Fish,Tilapia,kg,143.55,175.45,159.5
+2024-07-25,Fish,Tilapia,kg,144.59,176.72,160.65
+2024-08-01,Fish,Tilapia,kg,144.09,176.11,160.1
+2024-08-08,Fish,Tilapia,kg,143.96,175.96,159.96
+2024-08-15,Fish,Tilapia,kg,147.64,180.44,164.04
+2024-08-22,Fish,Tilapia,kg,149.9,183.22,166.56
+2024-08-29,Fish,Tilapia,kg,154.54,188.88,171.71
+2024-09-05,Fish,Tilapia,kg,154.52,188.86,171.69
+2024-09-12,Fish,Tilapia,kg,152.72,186.66,169.69
+2024-09-19,Fish,Tilapia,kg,152.24,186.07,169.15
+2024-09-26,Fish,Tilapia,kg,153.05,187.06,170.05
+2024-10-03,Fish,Tilapia,kg,153.51,187.63,170.57
+2024-10-10,Fish,Tilapia,kg,150.03,183.37,166.7
+2024-10-17,Fish,Tilapia,kg,149.98,183.3,166.64
+2024-10-24,Fish,Tilapia,kg,150.21,183.59,166.9
+2024-10-31,Fish,Tilapia,kg,157.37,192.35,174.86
+2024-11-07,Fish,Tilapia,kg,162.67,198.81,180.74
+2024-11-14,Fish,Tilapia,kg,159.1,194.46,176.78
+2024-11-21,Fish,Tilapia,kg,157.29,192.25,174.77
+2024-11-28,Fish,Tilapia,kg,151.8,185.54,168.67
+2024-12-05,Fish,Tilapia,kg,149.04,182.16,165.6
+2024-12-12,Fish,Tilapia,kg,148.95,182.05,165.5
+2024-12-19,Fish,Tilapia,kg,151.5,185.16,168.33
+2024-12-26,Fish,Tilapia,kg,148.23,181.17,164.7
+2025-01-02,Fish,Tilapia,kg,145.25,177.53,161.39
+2025-01-09,Fish,Tilapia,kg,138.16,168.86,153.51
+2025-01-16,Fish,Tilapia,kg,136.75,167.15,151.95
+2025-01-23,Fish,Tilapia,kg,133.0,162.56,147.78
+2025-01-30,Fish,Tilapia,kg,130.79,159.85,145.32
+2025-02-06,Fish,Tilapia,kg,127.78,156.18,141.98
+2025-02-13,Fish,Tilapia,kg,126.89,155.09,140.99
+2025-02-20,Fish,Tilapia,kg,121.96,149.06,135.51
+2025-02-27,Fish,Tilapia,kg,117.99,144.21,131.1
+2025-03-06,Fish,Tilapia,kg,122.76,150.04,136.4
+2025-03-13,Fish,Tilapia,kg,119.38,145.9,132.64
+2025-03-20,Fish,Tilapia,kg,116.64,142.56,129.6
+2025-03-27,Fish,Tilapia,kg,120.95,147.83,134.39
+2025-04-03,Fish,Tilapia,kg,128.24,156.74,142.49
+2025-04-10,Fish,Tilapia,kg,125.43,153.31,139.37
+2025-04-17,Fish,Tilapia,kg,124.79,152.52,138.65
+2025-04-24,Fish,Tilapia,kg,126.01,154.01,140.01
+2025-05-01,Fish,Tilapia,kg,130.93,160.03,145.48
+2025-05-08,Fish,Tilapia,kg,128.95,157.61,143.28
+2025-05-15,Fish,Tilapia,kg,128.98,157.64,143.31
+2025-05-22,Fish,Tilapia,kg,131.75,161.03,146.39
+2025-05-29,Fish,Tilapia,kg,133.72,163.44,148.58
+2025-06-05,Fish,Tilapia,kg,133.6,163.29,148.45
+2025-06-12,Fish,Tilapia,kg,134.17,163.99,149.08
+2025-06-19,Fish,Tilapia,kg,131.46,160.68,146.07
+2025-06-26,Fish,Tilapia,kg,131.79,161.07,146.43
+2025-07-03,Fish,Tilapia,kg,132.04,161.38,146.71
+2025-07-10,Fish,Tilapia,kg,133.6,163.29,148.45
+2025-07-17,Fish,Tilapia,kg,133.05,162.61,147.83
+2025-07-24,Fish,Tilapia,kg,135.2,165.24,150.22
+2025-07-31,Fish,Tilapia,kg,138.83,169.68,154.25
+2025-08-07,Fish,Tilapia,kg,140.05,171.17,155.61
+2025-08-14,Fish,Tilapia,kg,141.77,173.27,157.52
+2025-08-21,Fish,Tilapia,kg,142.55,174.23,158.39
+2025-08-28,Fish,Tilapia,kg,143.08,174.88,158.98
+2025-09-04,Fish,Tilapia,kg,141.45,172.89,157.17
+2025-09-11,Fish,Tilapia,kg,142.66,174.36,158.51
+2025-09-18,Fish,Tilapia,kg,142.57,174.25,158.41
+2025-09-25,Fish,Tilapia,kg,148.73,181.79,165.26
+2025-10-02,Fish,Tilapia,kg,153.41,187.51,170.46
+2025-10-09,Fish,Tilapia,kg,154.4,188.72,171.56
+2025-10-16,Fish,Tilapia,kg,151.74,185.46,168.6
+2025-10-23,Fish,Tilapia,kg,147.96,180.84,164.4
+2025-10-30,Fish,Tilapia,kg,150.96,184.5,167.73
+2025-11-06,Fish,Tilapia,kg,151.07,184.65,167.86
+2025-11-13,Fish,Tilapia,kg,151.76,185.48,168.62
+2025-11-20,Fish,Tilapia,kg,145.72,178.1,161.91
+2025-11-27,Fish,Tilapia,kg,147.53,180.31,163.92
+2025-12-04,Fish,Tilapia,kg,147.9,180.76,164.33
+2025-12-11,Fish,Tilapia,kg,143.65,175.57,159.61
+2025-12-18,Fish,Tilapia,kg,141.29,172.69,156.99
+2025-12-25,Fish,Tilapia,kg,141.01,172.35,156.68
+2026-01-01,Fish,Tilapia,kg,140.15,171.29,155.72
+2026-01-08,Fish,Tilapia,kg,138.34,169.08,153.71
+2026-01-15,Fish,Tilapia,kg,137.11,167.57,152.34
+2026-01-22,Fish,Tilapia,kg,135.51,165.63,150.57
+2026-01-29,Fish,Tilapia,kg,135.09,165.11,150.1
+2026-02-05,Fish,Tilapia,kg,138.33,169.07,153.7
+2026-02-12,Fish,Tilapia,kg,130.74,159.8,145.27
+2026-02-19,Fish,Tilapia,kg,129.54,158.32,143.93
+2026-02-26,Fish,Tilapia,kg,129.51,158.29,143.9
+2026-03-05,Fish,Tilapia,kg,129.9,158.76,144.33
+2026-03-12,Fish,Tilapia,kg,128.66,157.25,142.95
+2026-03-19,Fish,Tilapia,kg,124.05,151.61,137.83
+2026-03-26,Fish,Tilapia,kg,124.81,152.55,138.68
+2026-04-02,Fish,Tilapia,kg,129.26,157.98,143.62
+2026-04-09,Fish,Tilapia,kg,125.51,153.41,139.46
+2026-04-16,Fish,Tilapia,kg,127.98,156.42,142.2
+2026-04-23,Fish,Tilapia,kg,127.52,155.86,141.69
+2026-04-30,Fish,Tilapia,kg,127.84,156.24,142.04
+2026-05-07,Fish,Tilapia,kg,125.74,153.68,139.71
+2026-05-14,Fish,Tilapia,kg,125.54,153.44,139.49
+2026-05-21,Fish,Tilapia,kg,129.58,158.38,143.98
+2026-05-28,Fish,Tilapia,kg,131.92,161.24,146.58
+2026-06-04,Fish,Tilapia,kg,137.47,168.03,152.75
+2026-06-11,Fish,Tilapia,kg,141.72,173.22,157.47
+2026-06-18,Fish,Tilapia,kg,144.0,176.0,160.0
+2024-06-27,Fish,"Galunggong, Local",kg,168.88,206.4,187.64
+2024-07-04,Fish,"Galunggong, Local",kg,171.6,209.74,190.67
+2024-07-11,Fish,"Galunggong, Local",kg,175.72,214.76,195.24
+2024-07-18,Fish,"Galunggong, Local",kg,175.89,214.97,195.43
+2024-07-25,Fish,"Galunggong, Local",kg,177.29,216.69,196.99
+2024-08-01,Fish,"Galunggong, Local",kg,175.92,215.02,195.47
+2024-08-08,Fish,"Galunggong, Local",kg,180.46,220.56,200.51
+2024-08-15,Fish,"Galunggong, Local",kg,177.16,216.54,196.85
+2024-08-22,Fish,"Galunggong, Local",kg,180.76,220.94,200.85
+2024-08-29,Fish,"Galunggong, Local",kg,180.76,220.92,200.84
+2024-09-05,Fish,"Galunggong, Local",kg,185.59,226.83,206.21
+2024-09-12,Fish,"Galunggong, Local",kg,188.8,230.76,209.78
+2024-09-19,Fish,"Galunggong, Local",kg,196.06,239.64,217.85
+2024-09-26,Fish,"Galunggong, Local",kg,199.03,243.27,221.15
+2024-10-03,Fish,"Galunggong, Local",kg,192.79,235.63,214.21
+2024-10-10,Fish,"Galunggong, Local",kg,192.28,235.02,213.65
+2024-10-17,Fish,"Galunggong, Local",kg,187.43,229.08,208.25
+2024-10-24,Fish,"Galunggong, Local",kg,184.94,226.04,205.49
+2024-10-31,Fish,"Galunggong, Local",kg,189.9,232.1,211.0
+2024-11-07,Fish,"Galunggong, Local",kg,191.47,234.03,212.75
+2024-11-14,Fish,"Galunggong, Local",kg,187.86,229.6,208.73
+2024-11-21,Fish,"Galunggong, Local",kg,183.04,223.72,203.38
+2024-11-28,Fish,"Galunggong, Local",kg,182.03,222.48,202.25
+2024-12-05,Fish,"Galunggong, Local",kg,176.48,215.7,196.09
+2024-12-12,Fish,"Galunggong, Local",kg,172.93,211.35,192.14
+2024-12-19,Fish,"Galunggong, Local",kg,172.77,211.17,191.97
+2024-12-26,Fish,"Galunggong, Local",kg,175.54,214.54,195.04
+2025-01-02,Fish,"Galunggong, Local",kg,176.41,215.61,196.01
+2025-01-09,Fish,"Galunggong, Local",kg,167.31,204.49,185.9
+2025-01-16,Fish,"Galunggong, Local",kg,167.18,204.33,185.75
+2025-01-23,Fish,"Galunggong, Local",kg,166.31,203.27,184.79
+2025-01-30,Fish,"Galunggong, Local",kg,166.65,203.69,185.17
+2025-02-06,Fish,"Galunggong, Local",kg,171.15,209.19,190.17
+2025-02-13,Fish,"Galunggong, Local",kg,163.4,199.71,181.55
+2025-02-20,Fish,"Galunggong, Local",kg,160.76,196.48,178.62
+2025-02-27,Fish,"Galunggong, Local",kg,162.05,198.07,180.06
+2025-03-06,Fish,"Galunggong, Local",kg,156.55,191.33,173.94
+2025-03-13,Fish,"Galunggong, Local",kg,160.88,196.64,178.76
+2025-03-20,Fish,"Galunggong, Local",kg,161.87,197.84,179.85
+2025-03-27,Fish,"Galunggong, Local",kg,164.56,201.12,182.84
+2025-04-03,Fish,"Galunggong, Local",kg,162.76,198.92,180.84
+2025-04-10,Fish,"Galunggong, Local",kg,165.65,202.46,184.05
+2025-04-17,Fish,"Galunggong, Local",kg,169.59,207.27,188.43
+2025-04-24,Fish,"Galunggong, Local",kg,170.89,208.87,189.88
+2025-05-01,Fish,"Galunggong, Local",kg,172.34,210.64,191.49
+2025-05-08,Fish,"Galunggong, Local",kg,174.05,212.73,193.39
+2025-05-15,Fish,"Galunggong, Local",kg,171.95,210.16,191.05
+2025-05-22,Fish,"Galunggong, Local",kg,172.42,210.74,191.58
+2025-05-29,Fish,"Galunggong, Local",kg,172.96,211.4,192.18
+2025-06-05,Fish,"Galunggong, Local",kg,175.45,214.44,194.95
+2025-06-12,Fish,"Galunggong, Local",kg,180.23,220.29,200.26
+2025-06-19,Fish,"Galunggong, Local",kg,177.72,217.22,197.47
+2025-06-26,Fish,"Galunggong, Local",kg,178.57,218.25,198.41
+2025-07-03,Fish,"Galunggong, Local",kg,185.27,226.45,205.86
+2025-07-10,Fish,"Galunggong, Local",kg,183.84,224.7,204.27
+2025-07-17,Fish,"Galunggong, Local",kg,182.1,222.56,202.33
+2025-07-24,Fish,"Galunggong, Local",kg,184.05,224.95,204.5
+2025-07-31,Fish,"Galunggong, Local",kg,188.35,230.21,209.28
+2025-08-07,Fish,"Galunggong, Local",kg,189.47,231.57,210.52
+2025-08-14,Fish,"Galunggong, Local",kg,195.57,239.03,217.3
+2025-08-21,Fish,"Galunggong, Local",kg,199.85,244.26,222.05
+2025-08-28,Fish,"Galunggong, Local",kg,204.0,249.34,226.67
+2025-09-04,Fish,"Galunggong, Local",kg,206.88,252.86,229.87
+2025-09-11,Fish,"Galunggong, Local",kg,217.22,265.49,241.35
+2025-09-18,Fish,"Galunggong, Local",kg,216.6,264.74,240.67
+2025-09-25,Fish,"Galunggong, Local",kg,208.19,254.45,231.32
+2025-10-02,Fish,"Galunggong, Local",kg,214.88,262.64,238.76
+2025-10-09,Fish,"Galunggong, Local",kg,212.65,259.91,236.28
+2025-10-16,Fish,"Galunggong, Local",kg,212.65,259.91,236.28
+2025-10-23,Fish,"Galunggong, Local",kg,217.65,266.01,241.83
+2025-10-30,Fish,"Galunggong, Local",kg,209.99,256.65,233.32
+2025-11-06,Fish,"Galunggong, Local",kg,203.89,249.19,226.54
+2025-11-13,Fish,"Galunggong, Local",kg,196.45,240.11,218.28
+2025-11-20,Fish,"Galunggong, Local",kg,192.26,234.98,213.62
+2025-11-27,Fish,"Galunggong, Local",kg,192.75,235.59,214.17
+2025-12-04,Fish,"Galunggong, Local",kg,193.5,236.5,215.0
+2025-12-11,Fish,"Galunggong, Local",kg,193.24,236.18,214.71
+2025-12-18,Fish,"Galunggong, Local",kg,186.52,227.96,207.24
+2025-12-25,Fish,"Galunggong, Local",kg,176.81,216.11,196.46
+2026-01-01,Fish,"Galunggong, Local",kg,175.72,214.78,195.25
+2026-01-08,Fish,"Galunggong, Local",kg,172.85,211.26,192.05
+2026-01-15,Fish,"Galunggong, Local",kg,173.23,211.73,192.48
+2026-01-22,Fish,"Galunggong, Local",kg,174.53,213.31,193.92
+2026-01-29,Fish,"Galunggong, Local",kg,173.93,212.58,193.25
+2026-02-05,Fish,"Galunggong, Local",kg,175.59,214.61,195.1
+2026-02-12,Fish,"Galunggong, Local",kg,175.49,214.49,194.99
+2026-02-19,Fish,"Galunggong, Local",kg,176.57,215.81,196.19
+2026-02-26,Fish,"Galunggong, Local",kg,173.45,211.99,192.72
+2026-03-05,Fish,"Galunggong, Local",kg,172.31,210.61,191.46
+2026-03-12,Fish,"Galunggong, Local",kg,172.62,210.98,191.8
+2026-03-19,Fish,"Galunggong, Local",kg,175.25,214.19,194.72
+2026-03-26,Fish,"Galunggong, Local",kg,173.8,212.42,193.11
+2026-04-02,Fish,"Galunggong, Local",kg,175.7,214.74,195.22
+2026-04-09,Fish,"Galunggong, Local",kg,175.0,213.88,194.44
+2026-04-16,Fish,"Galunggong, Local",kg,174.96,213.84,194.4
+2026-04-23,Fish,"Galunggong, Local",kg,178.42,218.06,198.24
+2026-04-30,Fish,"Galunggong, Local",kg,172.09,210.33,191.21
+2026-05-07,Fish,"Galunggong, Local",kg,168.44,205.87,187.15
+2026-05-14,Fish,"Galunggong, Local",kg,164.36,200.88,182.62
+2026-05-21,Fish,"Galunggong, Local",kg,157.76,192.82,175.29
+2026-05-28,Fish,"Galunggong, Local",kg,156.6,191.4,174.0
+2026-06-04,Fish,"Galunggong, Local",kg,160.02,195.58,177.8
+2026-06-11,Fish,"Galunggong, Local",kg,160.22,195.82,178.02
+2026-06-18,Fish,"Galunggong, Local",kg,162.0,198.0,180.0
+2024-06-27,Poultry Meat Products,Whole Chicken,kg,176.94,216.26,196.6
+2024-07-04,Poultry Meat Products,Whole Chicken,kg,183.01,223.69,203.35
+2024-07-11,Poultry Meat Products,Whole Chicken,kg,184.08,224.98,204.53
+2024-07-18,Poultry Meat Products,Whole Chicken,kg,190.44,232.76,211.6
+2024-07-25,Poultry Meat Products,Whole Chicken,kg,192.05,234.73,213.39
+2024-08-01,Poultry Meat Products,Whole Chicken,kg,190.03,232.27,211.15
+2024-08-08,Poultry Meat Products,Whole Chicken,kg,188.87,230.84,209.85
+2024-08-15,Poultry Meat Products,Whole Chicken,kg,184.29,225.25,204.77
+2024-08-22,Poultry Meat Products,Whole Chicken,kg,181.86,222.28,202.07
+2024-08-29,Poultry Meat Products,Whole Chicken,kg,181.24,221.52,201.38
+2024-09-05,Poultry Meat Products,Whole Chicken,kg,184.72,225.78,205.25
+2024-09-12,Poultry Meat Products,Whole Chicken,kg,191.61,234.19,212.9
+2024-09-19,Poultry Meat Products,Whole Chicken,kg,186.63,228.11,207.37
+2024-09-26,Poultry Meat Products,Whole Chicken,kg,188.18,230.0,209.09
+2024-10-03,Poultry Meat Products,Whole Chicken,kg,184.23,225.17,204.7
+2024-10-10,Poultry Meat Products,Whole Chicken,kg,185.74,227.02,206.38
+2024-10-17,Poultry Meat Products,Whole Chicken,kg,184.86,225.94,205.4
+2024-10-24,Poultry Meat Products,Whole Chicken,kg,177.68,217.16,197.42
+2024-10-31,Poultry Meat Products,Whole Chicken,kg,180.33,220.41,200.37
+2024-11-07,Poultry Meat Products,Whole Chicken,kg,177.37,216.79,197.08
+2024-11-14,Poultry Meat Products,Whole Chicken,kg,174.59,213.39,193.99
+2024-11-21,Poultry Meat Products,Whole Chicken,kg,169.92,207.68,188.8
+2024-11-28,Poultry Meat Products,Whole Chicken,kg,166.68,203.72,185.2
+2024-12-05,Poultry Meat Products,Whole Chicken,kg,167.0,204.12,185.56
+2024-12-12,Poultry Meat Products,Whole Chicken,kg,165.22,201.94,183.58
+2024-12-19,Poultry Meat Products,Whole Chicken,kg,165.13,201.83,183.48
+2024-12-26,Poultry Meat Products,Whole Chicken,kg,165.13,201.83,183.48
+2025-01-02,Poultry Meat Products,Whole Chicken,kg,168.33,205.73,187.03
+2025-01-09,Poultry Meat Products,Whole Chicken,kg,166.0,202.88,184.44
+2025-01-16,Poultry Meat Products,Whole Chicken,kg,160.05,195.61,177.83
+2025-01-23,Poultry Meat Products,Whole Chicken,kg,162.43,198.53,180.48
+2025-01-30,Poultry Meat Products,Whole Chicken,kg,160.35,195.99,178.17
+2025-02-06,Poultry Meat Products,Whole Chicken,kg,163.03,199.27,181.15
+2025-02-13,Poultry Meat Products,Whole Chicken,kg,163.46,199.78,181.62
+2025-02-20,Poultry Meat Products,Whole Chicken,kg,162.3,198.36,180.33
+2025-02-27,Poultry Meat Products,Whole Chicken,kg,162.83,199.01,180.92
+2025-03-06,Poultry Meat Products,Whole Chicken,kg,168.8,206.32,187.56
+2025-03-13,Poultry Meat Products,Whole Chicken,kg,175.58,214.6,195.09
+2025-03-20,Poultry Meat Products,Whole Chicken,kg,175.6,214.62,195.11
+2025-03-27,Poultry Meat Products,Whole Chicken,kg,176.09,215.22,195.65
+2025-04-03,Poultry Meat Products,Whole Chicken,kg,179.99,219.99,199.99
+2025-04-10,Poultry Meat Products,Whole Chicken,kg,177.2,216.58,196.89
+2025-04-17,Poultry Meat Products,Whole Chicken,kg,178.78,218.5,198.64
+2025-04-24,Poultry Meat Products,Whole Chicken,kg,179.22,219.04,199.13
+2025-05-01,Poultry Meat Products,Whole Chicken,kg,181.02,221.24,201.13
+2025-05-08,Poultry Meat Products,Whole Chicken,kg,178.82,218.56,198.69
+2025-05-15,Poultry Meat Products,Whole Chicken,kg,174.12,212.82,193.47
+2025-05-22,Poultry Meat Products,Whole Chicken,kg,168.0,205.34,186.67
+2025-05-29,Poultry Meat Products,Whole Chicken,kg,165.31,202.05,183.68
+2025-06-05,Poultry Meat Products,Whole Chicken,kg,164.89,201.53,183.21
+2025-06-12,Poultry Meat Products,Whole Chicken,kg,165.06,201.74,183.4
+2025-06-19,Poultry Meat Products,Whole Chicken,kg,172.81,211.21,192.01
+2025-06-26,Poultry Meat Products,Whole Chicken,kg,177.96,217.5,197.73
+2025-07-03,Poultry Meat Products,Whole Chicken,kg,175.83,214.91,195.37
+2025-07-10,Poultry Meat Products,Whole Chicken,kg,178.33,217.95,198.14
+2025-07-17,Poultry Meat Products,Whole Chicken,kg,178.11,217.69,197.9
+2025-07-24,Poultry Meat Products,Whole Chicken,kg,178.27,217.89,198.08
+2025-07-31,Poultry Meat Products,Whole Chicken,kg,180.05,220.06,200.05
+2025-08-07,Poultry Meat Products,Whole Chicken,kg,183.33,224.07,203.7
+2025-08-14,Poultry Meat Products,Whole Chicken,kg,183.03,223.71,203.37
+2025-08-21,Poultry Meat Products,Whole Chicken,kg,187.8,229.54,208.67
+2025-08-28,Poultry Meat Products,Whole Chicken,kg,184.25,225.19,204.72
+2025-09-04,Poultry Meat Products,Whole Chicken,kg,184.82,225.9,205.36
+2025-09-11,Poultry Meat Products,Whole Chicken,kg,195.1,238.46,216.78
+2025-09-18,Poultry Meat Products,Whole Chicken,kg,196.23,239.83,218.03
+2025-09-25,Poultry Meat Products,Whole Chicken,kg,202.02,246.92,224.47
+2025-10-02,Poultry Meat Products,Whole Chicken,kg,202.3,247.26,224.78
+2025-10-09,Poultry Meat Products,Whole Chicken,kg,204.4,249.82,227.11
+2025-10-16,Poultry Meat Products,Whole Chicken,kg,203.73,249.01,226.37
+2025-10-23,Poultry Meat Products,Whole Chicken,kg,202.44,247.42,224.93
+2025-10-30,Poultry Meat Products,Whole Chicken,kg,198.56,242.68,220.62
+2025-11-06,Poultry Meat Products,Whole Chicken,kg,199.38,243.68,221.53
+2025-11-13,Poultry Meat Products,Whole Chicken,kg,195.01,238.35,216.68
+2025-11-20,Poultry Meat Products,Whole Chicken,kg,196.5,240.16,218.33
+2025-11-27,Poultry Meat Products,Whole Chicken,kg,199.57,243.91,221.74
+2025-12-04,Poultry Meat Products,Whole Chicken,kg,199.72,244.1,221.91
+2025-12-11,Poultry Meat Products,Whole Chicken,kg,197.21,241.03,219.12
+2025-12-18,Poultry Meat Products,Whole Chicken,kg,197.6,241.51,219.55
+2025-12-25,Poultry Meat Products,Whole Chicken,kg,194.96,238.28,216.62
+2026-01-01,Poultry Meat Products,Whole Chicken,kg,197.21,241.03,219.12
+2026-01-08,Poultry Meat Products,Whole Chicken,kg,188.77,230.71,209.74
+2026-01-15,Poultry Meat Products,Whole Chicken,kg,186.21,227.59,206.9
+2026-01-22,Poultry Meat Products,Whole Chicken,kg,177.77,217.27,197.52
+2026-01-29,Poultry Meat Products,Whole Chicken,kg,171.46,209.56,190.51
+2026-02-05,Poultry Meat Products,Whole Chicken,kg,175.2,214.14,194.67
+2026-02-12,Poultry Meat Products,Whole Chicken,kg,177.45,216.89,197.17
+2026-02-19,Poultry Meat Products,Whole Chicken,kg,174.14,212.84,193.49
+2026-02-26,Poultry Meat Products,Whole Chicken,kg,168.35,205.77,187.06
+2026-03-05,Poultry Meat Products,Whole Chicken,kg,158.19,193.35,175.77
+2026-03-12,Poultry Meat Products,Whole Chicken,kg,156.14,190.84,173.49
+2026-03-19,Poultry Meat Products,Whole Chicken,kg,163.67,200.05,181.86
+2026-03-26,Poultry Meat Products,Whole Chicken,kg,165.03,201.71,183.37
+2026-04-02,Poultry Meat Products,Whole Chicken,kg,163.27,199.55,181.41
+2026-04-09,Poultry Meat Products,Whole Chicken,kg,165.01,201.67,183.34
+2026-04-16,Poultry Meat Products,Whole Chicken,kg,160.28,195.9,178.09
+2026-04-23,Poultry Meat Products,Whole Chicken,kg,159.8,195.32,177.56
+2026-04-30,Poultry Meat Products,Whole Chicken,kg,160.72,196.44,178.58
+2026-05-07,Poultry Meat Products,Whole Chicken,kg,161.16,196.98,179.07
+2026-05-14,Poultry Meat Products,Whole Chicken,kg,164.57,201.15,182.86
+2026-05-21,Poultry Meat Products,Whole Chicken,kg,166.66,203.7,185.18
+2026-05-28,Poultry Meat Products,Whole Chicken,kg,169.96,207.72,188.84
+2026-06-04,Poultry Meat Products,Whole Chicken,kg,168.74,206.24,187.49
+2026-06-11,Poultry Meat Products,Whole Chicken,kg,172.99,211.43,192.21
+2026-06-18,Poultry Meat Products,Whole Chicken,kg,180.0,220.0,200.0
+2024-06-27,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,60.51,73.95,67.23
+2024-07-04,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,59.88,73.18,66.53
+2024-07-11,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,61.94,75.7,68.82
+2024-07-18,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,62.13,75.93,69.03
+2024-07-25,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,64.32,78.62,71.47
+2024-08-01,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,64.15,78.41,71.28
+2024-08-08,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,66.43,81.19,73.81
+2024-08-15,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,66.94,81.82,74.38
+2024-08-22,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,67.59,82.61,75.1
+2024-08-29,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,70.0,85.56,77.78
+2024-09-05,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,69.7,85.2,77.45
+2024-09-12,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,68.55,83.79,76.17
+2024-09-19,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,68.03,83.15,75.59
+2024-09-26,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,68.68,83.94,76.31
+2024-10-03,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,66.53,81.31,73.92
+2024-10-10,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,67.29,82.25,74.77
+2024-10-17,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,66.43,81.19,73.81
+2024-10-24,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,67.77,82.83,75.3
+2024-10-31,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,64.36,78.66,71.51
+2024-11-07,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,63.07,77.09,70.08
+2024-11-14,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,60.67,74.15,67.41
+2024-11-21,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,59.34,72.52,65.93
+2024-11-28,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,59.26,72.44,65.85
+2024-12-05,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,58.66,71.7,65.18
+2024-12-12,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.96,70.84,64.4
+2024-12-19,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.37,70.11,63.74
+2024-12-26,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.19,69.89,63.54
+2025-01-02,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.64,68.0,61.82
+2025-01-09,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.03,68.49,62.26
+2025-01-16,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.38,68.92,62.65
+2025-01-23,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.45,68.99,62.72
+2025-01-30,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.73,69.33,63.03
+2025-02-06,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.74,69.36,63.05
+2025-02-13,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,58.8,71.86,65.33
+2025-02-20,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,58.44,71.42,64.93
+2025-02-27,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.86,70.72,64.29
+2025-03-06,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.83,69.45,63.14
+2025-03-13,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.54,67.88,61.71
+2025-03-20,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,54.11,66.13,60.12
+2025-03-27,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,53.13,64.93,59.03
+2025-04-03,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,53.08,64.88,58.98
+2025-04-10,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,53.51,65.4,59.45
+2025-04-17,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,53.68,65.6,59.64
+2025-04-24,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,53.02,64.8,58.91
+2025-05-01,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,54.18,66.22,60.2
+2025-05-08,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.23,67.51,61.37
+2025-05-15,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.34,67.64,61.49
+2025-05-22,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,54.94,67.14,61.04
+2025-05-29,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.89,68.31,62.1
+2025-06-05,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.47,69.01,62.74
+2025-06-12,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.24,67.52,61.38
+2025-06-19,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.56,67.9,61.73
+2025-06-26,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.26,68.76,62.51
+2025-07-03,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.66,68.02,61.84
+2025-07-10,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.27,68.77,62.52
+2025-07-17,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.03,67.25,61.14
+2025-07-24,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.9,69.54,63.22
+2025-07-31,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,58.7,71.74,65.22
+2025-08-07,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,58.73,71.79,65.26
+2025-08-14,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,59.46,72.68,66.07
+2025-08-21,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.93,69.58,63.25
+2025-08-28,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.83,68.23,62.03
+2025-09-04,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.66,68.04,61.85
+2025-09-11,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,54.6,66.74,60.67
+2025-09-18,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.47,67.79,61.63
+2025-09-25,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.75,70.59,64.17
+2025-10-02,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,56.38,68.92,62.65
+2025-10-09,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.37,67.67,61.52
+2025-10-16,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.51,67.85,61.68
+2025-10-23,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.16,69.86,63.51
+2025-10-30,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.58,67.93,61.75
+2025-11-06,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.6,67.96,61.78
+2025-11-13,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,57.37,70.11,63.74
+2025-11-20,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,55.19,67.45,61.32
+2025-11-27,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,53.46,65.34,59.4
+2025-12-04,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,52.66,64.36,58.51
+2025-12-11,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,51.76,63.26,57.51
+2025-12-18,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,52.23,63.83,58.03
+2025-12-25,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,52.1,63.68,57.89
+2026-01-01,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,49.92,61.02,55.47
+2026-01-08,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,50.09,61.22,55.65
+2026-01-15,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,49.17,60.09,54.63
+2026-01-22,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,50.1,61.24,55.67
+2026-01-29,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,49.18,60.1,54.64
+2026-02-05,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,48.28,59.0,53.64
+2026-02-12,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,48.56,59.35,53.95
+2026-02-19,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,49.08,59.98,54.53
+2026-02-26,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,49.34,60.3,54.82
+2026-03-05,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.56,58.12,52.84
+2026-03-12,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.97,58.63,53.3
+2026-03-19,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,46.93,57.35,52.14
+2026-03-26,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.12,57.6,52.36
+2026-04-02,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,45.82,56.0,50.91
+2026-04-09,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,46.3,56.58,51.44
+2026-04-16,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,45.65,55.79,50.72
+2026-04-23,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,44.63,54.55,49.59
+2026-04-30,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,45.44,55.54,50.49
+2026-05-07,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,45.86,56.06,50.96
+2026-05-14,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,45.54,55.66,50.6
+2026-05-21,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.15,57.63,52.39
+2026-05-28,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.02,57.48,52.25
+2026-06-04,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.37,57.89,52.63
+2026-06-11,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.95,58.61,53.28
+2026-06-18,Local Commercial Rice,Well Milled 1-19% Bran Streak,kg,47.7,58.3,53.0
+2024-06-27,Poultry Eggs,"Chicken Egg White, Medium",pc,9.72,11.88,10.8
+2024-07-04,Poultry Eggs,"Chicken Egg White, Medium",pc,9.68,11.84,10.76
+2024-07-11,Poultry Eggs,"Chicken Egg White, Medium",pc,9.68,11.83,10.75
+2024-07-18,Poultry Eggs,"Chicken Egg White, Medium",pc,10.01,12.23,11.12
+2024-07-25,Poultry Eggs,"Chicken Egg White, Medium",pc,9.87,12.07,10.97
+2024-08-01,Poultry Eggs,"Chicken Egg White, Medium",pc,9.46,11.56,10.51
+2024-08-08,Poultry Eggs,"Chicken Egg White, Medium",pc,9.83,12.01,10.92
+2024-08-15,Poultry Eggs,"Chicken Egg White, Medium",pc,10.4,12.71,11.55
+2024-08-22,Poultry Eggs,"Chicken Egg White, Medium",pc,10.36,12.66,11.51
+2024-08-29,Poultry Eggs,"Chicken Egg White, Medium",pc,10.0,12.22,11.11
+2024-09-05,Poultry Eggs,"Chicken Egg White, Medium",pc,9.97,12.19,11.08
+2024-09-12,Poultry Eggs,"Chicken Egg White, Medium",pc,9.94,12.14,11.04
+2024-09-19,Poultry Eggs,"Chicken Egg White, Medium",pc,9.91,12.11,11.01
+2024-09-26,Poultry Eggs,"Chicken Egg White, Medium",pc,9.69,11.85,10.77
+2024-10-03,Poultry Eggs,"Chicken Egg White, Medium",pc,9.8,11.98,10.89
+2024-10-10,Poultry Eggs,"Chicken Egg White, Medium",pc,9.89,12.09,10.99
+2024-10-17,Poultry Eggs,"Chicken Egg White, Medium",pc,9.59,11.72,10.65
+2024-10-24,Poultry Eggs,"Chicken Egg White, Medium",pc,9.69,11.85,10.77
+2024-10-31,Poultry Eggs,"Chicken Egg White, Medium",pc,10.05,12.29,11.17
+2024-11-07,Poultry Eggs,"Chicken Egg White, Medium",pc,10.04,12.28,11.16
+2024-11-14,Poultry Eggs,"Chicken Egg White, Medium",pc,9.93,12.13,11.03
+2024-11-21,Poultry Eggs,"Chicken Egg White, Medium",pc,9.85,12.03,10.94
+2024-11-28,Poultry Eggs,"Chicken Egg White, Medium",pc,9.9,12.1,11.0
+2024-12-05,Poultry Eggs,"Chicken Egg White, Medium",pc,9.5,11.62,10.56
+2024-12-12,Poultry Eggs,"Chicken Egg White, Medium",pc,9.47,11.57,10.52
+2024-12-19,Poultry Eggs,"Chicken Egg White, Medium",pc,9.33,11.41,10.37
+2024-12-26,Poultry Eggs,"Chicken Egg White, Medium",pc,9.61,11.75,10.68
+2025-01-02,Poultry Eggs,"Chicken Egg White, Medium",pc,9.5,11.62,10.56
+2025-01-09,Poultry Eggs,"Chicken Egg White, Medium",pc,9.77,11.94,10.85
+2025-01-16,Poultry Eggs,"Chicken Egg White, Medium",pc,9.49,11.59,10.54
+2025-01-23,Poultry Eggs,"Chicken Egg White, Medium",pc,9.53,11.65,10.59
+2025-01-30,Poultry Eggs,"Chicken Egg White, Medium",pc,9.53,11.65,10.59
+2025-02-06,Poultry Eggs,"Chicken Egg White, Medium",pc,9.31,11.38,10.35
+2025-02-13,Poultry Eggs,"Chicken Egg White, Medium",pc,9.3,11.36,10.33
+2025-02-20,Poultry Eggs,"Chicken Egg White, Medium",pc,9.49,11.59,10.54
+2025-02-27,Poultry Eggs,"Chicken Egg White, Medium",pc,9.39,11.47,10.43
+2025-03-06,Poultry Eggs,"Chicken Egg White, Medium",pc,9.05,11.07,10.06
+2025-03-13,Poultry Eggs,"Chicken Egg White, Medium",pc,9.03,11.03,10.03
+2025-03-20,Poultry Eggs,"Chicken Egg White, Medium",pc,8.86,10.82,9.84
+2025-03-27,Poultry Eggs,"Chicken Egg White, Medium",pc,8.79,10.75,9.77
+2025-04-03,Poultry Eggs,"Chicken Egg White, Medium",pc,8.78,10.74,9.76
+2025-04-10,Poultry Eggs,"Chicken Egg White, Medium",pc,8.5,10.38,9.44
+2025-04-17,Poultry Eggs,"Chicken Egg White, Medium",pc,8.24,10.08,9.16
+2025-04-24,Poultry Eggs,"Chicken Egg White, Medium",pc,8.35,10.21,9.28
+2025-05-01,Poultry Eggs,"Chicken Egg White, Medium",pc,8.29,10.13,9.21
+2025-05-08,Poultry Eggs,"Chicken Egg White, Medium",pc,7.91,9.67,8.79
+2025-05-15,Poultry Eggs,"Chicken Egg White, Medium",pc,8.08,9.88,8.98
+2025-05-22,Poultry Eggs,"Chicken Egg White, Medium",pc,8.17,9.99,9.08
+2025-05-29,Poultry Eggs,"Chicken Egg White, Medium",pc,8.11,9.91,9.01
+2025-06-05,Poultry Eggs,"Chicken Egg White, Medium",pc,7.95,9.71,8.83
+2025-06-12,Poultry Eggs,"Chicken Egg White, Medium",pc,8.14,9.94,9.04
+2025-06-19,Poultry Eggs,"Chicken Egg White, Medium",pc,8.25,10.09,9.17
+2025-06-26,Poultry Eggs,"Chicken Egg White, Medium",pc,8.72,10.66,9.69
+2025-07-03,Poultry Eggs,"Chicken Egg White, Medium",pc,8.86,10.82,9.84
+2025-07-10,Poultry Eggs,"Chicken Egg White, Medium",pc,8.99,10.99,9.99
+2025-07-17,Poultry Eggs,"Chicken Egg White, Medium",pc,9.02,11.02,10.02
+2025-07-24,Poultry Eggs,"Chicken Egg White, Medium",pc,9.23,11.29,10.26
+2025-07-31,Poultry Eggs,"Chicken Egg White, Medium",pc,9.4,11.5,10.45
+2025-08-07,Poultry Eggs,"Chicken Egg White, Medium",pc,9.69,11.85,10.77
+2025-08-14,Poultry Eggs,"Chicken Egg White, Medium",pc,9.65,11.79,10.72
+2025-08-21,Poultry Eggs,"Chicken Egg White, Medium",pc,9.6,11.74,10.67
+2025-08-28,Poultry Eggs,"Chicken Egg White, Medium",pc,9.55,11.67,10.61
+2025-09-04,Poultry Eggs,"Chicken Egg White, Medium",pc,9.73,11.89,10.81
+2025-09-11,Poultry Eggs,"Chicken Egg White, Medium",pc,10.04,12.28,11.16
+2025-09-18,Poultry Eggs,"Chicken Egg White, Medium",pc,9.97,12.19,11.08
+2025-09-25,Poultry Eggs,"Chicken Egg White, Medium",pc,9.89,12.09,10.99
+2025-10-02,Poultry Eggs,"Chicken Egg White, Medium",pc,9.95,12.16,11.05
+2025-10-09,Poultry Eggs,"Chicken Egg White, Medium",pc,9.88,12.08,10.98
+2025-10-16,Poultry Eggs,"Chicken Egg White, Medium",pc,10.05,12.29,11.17
+2025-10-23,Poultry Eggs,"Chicken Egg White, Medium",pc,9.59,11.72,10.65
+2025-10-30,Poultry Eggs,"Chicken Egg White, Medium",pc,9.39,11.47,10.43
+2025-11-06,Poultry Eggs,"Chicken Egg White, Medium",pc,9.21,11.25,10.23
+2025-11-13,Poultry Eggs,"Chicken Egg White, Medium",pc,8.74,10.68,9.71
+2025-11-20,Poultry Eggs,"Chicken Egg White, Medium",pc,8.52,10.42,9.47
+2025-11-27,Poultry Eggs,"Chicken Egg White, Medium",pc,8.32,10.16,9.24
+2025-12-04,Poultry Eggs,"Chicken Egg White, Medium",pc,8.24,10.07,9.15
+2025-12-11,Poultry Eggs,"Chicken Egg White, Medium",pc,8.36,10.22,9.29
+2025-12-18,Poultry Eggs,"Chicken Egg White, Medium",pc,8.26,10.1,9.18
+2025-12-25,Poultry Eggs,"Chicken Egg White, Medium",pc,8.03,9.81,8.92
+2026-01-01,Poultry Eggs,"Chicken Egg White, Medium",pc,7.96,9.74,8.85
+2026-01-08,Poultry Eggs,"Chicken Egg White, Medium",pc,8.07,9.87,8.97
+2026-01-15,Poultry Eggs,"Chicken Egg White, Medium",pc,7.87,9.61,8.74
+2026-01-22,Poultry Eggs,"Chicken Egg White, Medium",pc,7.67,9.37,8.52
+2026-01-29,Poultry Eggs,"Chicken Egg White, Medium",pc,7.71,9.43,8.57
+2026-02-05,Poultry Eggs,"Chicken Egg White, Medium",pc,7.63,9.33,8.48
+2026-02-12,Poultry Eggs,"Chicken Egg White, Medium",pc,7.7,9.41,8.55
+2026-02-19,Poultry Eggs,"Chicken Egg White, Medium",pc,7.66,9.36,8.51
+2026-02-26,Poultry Eggs,"Chicken Egg White, Medium",pc,7.74,9.46,8.6
+2026-03-05,Poultry Eggs,"Chicken Egg White, Medium",pc,7.55,9.23,8.39
+2026-03-12,Poultry Eggs,"Chicken Egg White, Medium",pc,7.53,9.21,8.37
+2026-03-19,Poultry Eggs,"Chicken Egg White, Medium",pc,7.5,9.16,8.33
+2026-03-26,Poultry Eggs,"Chicken Egg White, Medium",pc,7.31,8.93,8.12
+2026-04-02,Poultry Eggs,"Chicken Egg White, Medium",pc,7.09,8.67,7.88
+2026-04-09,Poultry Eggs,"Chicken Egg White, Medium",pc,7.2,8.8,8.0
+2026-04-16,Poultry Eggs,"Chicken Egg White, Medium",pc,7.16,8.76,7.96
+2026-04-23,Poultry Eggs,"Chicken Egg White, Medium",pc,7.04,8.6,7.82
+2026-04-30,Poultry Eggs,"Chicken Egg White, Medium",pc,7.05,8.61,7.83
+2026-05-07,Poultry Eggs,"Chicken Egg White, Medium",pc,7.25,8.86,8.05
+2026-05-14,Poultry Eggs,"Chicken Egg White, Medium",pc,6.96,8.5,7.73
+2026-05-21,Poultry Eggs,"Chicken Egg White, Medium",pc,6.79,8.29,7.54
+2026-05-28,Poultry Eggs,"Chicken Egg White, Medium",pc,6.71,8.2,7.45
+2026-06-04,Poultry Eggs,"Chicken Egg White, Medium",pc,6.95,8.49,7.72
+2026-06-11,Poultry Eggs,"Chicken Egg White, Medium",pc,7.04,8.6,7.82
+2026-06-18,Poultry Eggs,"Chicken Egg White, Medium",pc,7.2,8.8,8.0
+2024-06-27,Lowland Vegetables,Ampalaya,kg,45.79,55.97,50.88
+2024-07-04,Lowland Vegetables,Ampalaya,kg,43.86,53.6,48.73
+2024-07-11,Lowland Vegetables,Ampalaya,kg,45.07,55.09,50.08
+2024-07-18,Lowland Vegetables,Ampalaya,kg,45.5,55.62,50.56
+2024-07-25,Lowland Vegetables,Ampalaya,kg,46.94,57.38,52.16
+2024-08-01,Lowland Vegetables,Ampalaya,kg,46.84,57.26,52.05
+2024-08-08,Lowland Vegetables,Ampalaya,kg,47.7,58.3,53.0
+2024-08-15,Lowland Vegetables,Ampalaya,kg,48.29,59.03,53.66
+2024-08-22,Lowland Vegetables,Ampalaya,kg,50.24,61.4,55.82
+2024-08-29,Lowland Vegetables,Ampalaya,kg,52.29,63.91,58.1
+2024-09-05,Lowland Vegetables,Ampalaya,kg,48.75,59.59,54.17
+2024-09-12,Lowland Vegetables,Ampalaya,kg,44.16,53.98,49.07
+2024-09-19,Lowland Vegetables,Ampalaya,kg,46.26,56.54,51.4
+2024-09-26,Lowland Vegetables,Ampalaya,kg,48.82,59.66,54.24
+2024-10-03,Lowland Vegetables,Ampalaya,kg,46.61,56.97,51.79
+2024-10-10,Lowland Vegetables,Ampalaya,kg,42.81,52.33,47.57
+2024-10-17,Lowland Vegetables,Ampalaya,kg,42.91,52.45,47.68
+2024-10-24,Lowland Vegetables,Ampalaya,kg,44.61,54.53,49.57
+2024-10-31,Lowland Vegetables,Ampalaya,kg,48.19,58.89,53.54
+2024-11-07,Lowland Vegetables,Ampalaya,kg,49.1,60.02,54.56
+2024-11-14,Lowland Vegetables,Ampalaya,kg,48.04,58.72,53.38
+2024-11-21,Lowland Vegetables,Ampalaya,kg,45.88,56.08,50.98
+2024-11-28,Lowland Vegetables,Ampalaya,kg,45.62,55.76,50.69
+2024-12-05,Lowland Vegetables,Ampalaya,kg,44.72,54.66,49.69
+2024-12-12,Lowland Vegetables,Ampalaya,kg,42.43,51.85,47.14
+2024-12-19,Lowland Vegetables,Ampalaya,kg,46.2,56.46,51.33
+2024-12-26,Lowland Vegetables,Ampalaya,kg,49.7,60.74,55.22
+2025-01-02,Lowland Vegetables,Ampalaya,kg,51.93,63.47,57.7
+2025-01-09,Lowland Vegetables,Ampalaya,kg,49.46,60.46,54.96
+2025-01-16,Lowland Vegetables,Ampalaya,kg,51.05,62.39,56.72
+2025-01-23,Lowland Vegetables,Ampalaya,kg,52.2,63.8,58.0
+2025-01-30,Lowland Vegetables,Ampalaya,kg,52.92,64.68,58.8
+2025-02-06,Lowland Vegetables,Ampalaya,kg,55.66,68.02,61.84
+2025-02-13,Lowland Vegetables,Ampalaya,kg,56.98,69.64,63.31
+2025-02-20,Lowland Vegetables,Ampalaya,kg,58.64,71.68,65.16
+2025-02-27,Lowland Vegetables,Ampalaya,kg,60.13,73.49,66.81
+2025-03-06,Lowland Vegetables,Ampalaya,kg,60.88,74.4,67.64
+2025-03-13,Lowland Vegetables,Ampalaya,kg,56.06,68.52,62.29
+2025-03-20,Lowland Vegetables,Ampalaya,kg,56.2,68.68,62.44
+2025-03-27,Lowland Vegetables,Ampalaya,kg,54.78,66.96,60.87
+2025-04-03,Lowland Vegetables,Ampalaya,kg,51.74,63.24,57.49
+2025-04-10,Lowland Vegetables,Ampalaya,kg,55.88,68.3,62.09
+2025-04-17,Lowland Vegetables,Ampalaya,kg,60.53,73.99,67.26
+2025-04-24,Lowland Vegetables,Ampalaya,kg,64.54,78.88,71.71
+2025-05-01,Lowland Vegetables,Ampalaya,kg,65.54,80.1,72.82
+2025-05-08,Lowland Vegetables,Ampalaya,kg,69.96,85.5,77.73
+2025-05-15,Lowland Vegetables,Ampalaya,kg,70.35,85.99,78.17
+2025-05-22,Lowland Vegetables,Ampalaya,kg,71.4,87.26,79.33
+2025-05-29,Lowland Vegetables,Ampalaya,kg,68.4,83.6,76.0
+2025-06-05,Lowland Vegetables,Ampalaya,kg,70.09,85.67,77.88
+2025-06-12,Lowland Vegetables,Ampalaya,kg,70.77,86.49,78.63
+2025-06-19,Lowland Vegetables,Ampalaya,kg,67.22,82.16,74.69
+2025-06-26,Lowland Vegetables,Ampalaya,kg,67.55,82.56,75.05
+2025-07-03,Lowland Vegetables,Ampalaya,kg,67.8,82.86,75.33
+2025-07-10,Lowland Vegetables,Ampalaya,kg,74.03,90.49,82.26
+2025-07-17,Lowland Vegetables,Ampalaya,kg,77.61,94.85,86.23
+2025-07-24,Lowland Vegetables,Ampalaya,kg,78.16,95.53,86.85
+2025-07-31,Lowland Vegetables,Ampalaya,kg,79.53,97.21,88.37
+2025-08-07,Lowland Vegetables,Ampalaya,kg,80.14,97.95,89.05
+2025-08-14,Lowland Vegetables,Ampalaya,kg,79.83,97.57,88.7
+2025-08-21,Lowland Vegetables,Ampalaya,kg,76.37,93.35,84.86
+2025-08-28,Lowland Vegetables,Ampalaya,kg,76.14,93.06,84.6
+2025-09-04,Lowland Vegetables,Ampalaya,kg,73.84,90.26,82.05
+2025-09-11,Lowland Vegetables,Ampalaya,kg,69.96,85.5,77.73
+2025-09-18,Lowland Vegetables,Ampalaya,kg,71.68,87.6,79.64
+2025-09-25,Lowland Vegetables,Ampalaya,kg,72.98,89.2,81.09
+2025-10-02,Lowland Vegetables,Ampalaya,kg,67.31,82.27,74.79
+2025-10-09,Lowland Vegetables,Ampalaya,kg,66.86,81.72,74.29
+2025-10-16,Lowland Vegetables,Ampalaya,kg,69.77,85.27,77.52
+2025-10-23,Lowland Vegetables,Ampalaya,kg,72.96,89.18,81.07
+2025-10-30,Lowland Vegetables,Ampalaya,kg,76.12,93.04,84.58
+2025-11-06,Lowland Vegetables,Ampalaya,kg,75.91,92.78,84.35
+2025-11-13,Lowland Vegetables,Ampalaya,kg,72.71,88.87,80.79
+2025-11-20,Lowland Vegetables,Ampalaya,kg,68.85,84.15,76.5
+2025-11-27,Lowland Vegetables,Ampalaya,kg,69.5,84.94,77.22
+2025-12-04,Lowland Vegetables,Ampalaya,kg,70.23,85.83,78.03
+2025-12-11,Lowland Vegetables,Ampalaya,kg,73.91,90.33,82.12
+2025-12-18,Lowland Vegetables,Ampalaya,kg,77.1,94.24,85.67
+2025-12-25,Lowland Vegetables,Ampalaya,kg,76.09,93.01,84.55
+2026-01-01,Lowland Vegetables,Ampalaya,kg,71.43,87.31,79.37
+2026-01-08,Lowland Vegetables,Ampalaya,kg,69.91,85.45,77.68
+2026-01-15,Lowland Vegetables,Ampalaya,kg,70.11,85.69,77.9
+2026-01-22,Lowland Vegetables,Ampalaya,kg,69.02,84.36,76.69
+2026-01-29,Lowland Vegetables,Ampalaya,kg,66.83,81.69,74.26
+2026-02-05,Lowland Vegetables,Ampalaya,kg,67.21,82.15,74.68
+2026-02-12,Lowland Vegetables,Ampalaya,kg,65.37,79.89,72.63
+2026-02-19,Lowland Vegetables,Ampalaya,kg,63.26,77.32,70.29
+2026-02-26,Lowland Vegetables,Ampalaya,kg,63.92,78.12,71.02
+2026-03-05,Lowland Vegetables,Ampalaya,kg,62.59,76.49,69.54
+2026-03-12,Lowland Vegetables,Ampalaya,kg,63.14,77.18,70.16
+2026-03-19,Lowland Vegetables,Ampalaya,kg,63.84,78.02,70.93
+2026-03-26,Lowland Vegetables,Ampalaya,kg,60.62,74.1,67.36
+2026-04-02,Lowland Vegetables,Ampalaya,kg,59.35,72.53,65.94
+2026-04-09,Lowland Vegetables,Ampalaya,kg,63.4,77.48,70.44
+2026-04-16,Lowland Vegetables,Ampalaya,kg,60.3,73.7,67.0
+2026-04-23,Lowland Vegetables,Ampalaya,kg,54.98,67.2,61.09
+2026-04-30,Lowland Vegetables,Ampalaya,kg,50.75,62.03,56.39
+2026-05-07,Lowland Vegetables,Ampalaya,kg,51.05,62.39,56.72
+2026-05-14,Lowland Vegetables,Ampalaya,kg,51.38,62.8,57.09
+2026-05-21,Lowland Vegetables,Ampalaya,kg,51.4,62.82,57.11
+2026-05-28,Lowland Vegetables,Ampalaya,kg,54.63,66.77,60.7
+2026-06-04,Lowland Vegetables,Ampalaya,kg,48.75,59.59,54.17
+2026-06-11,Lowland Vegetables,Ampalaya,kg,49.98,61.08,55.53
+2026-06-18,Lowland Vegetables,Ampalaya,kg,54.0,66.0,60.0
+2024-06-27,Highland Vegetables,"Carrots, Local",kg,111.36,136.1,123.73
+2024-07-04,Highland Vegetables,"Carrots, Local",kg,110.27,134.77,122.52
+2024-07-11,Highland Vegetables,"Carrots, Local",kg,107.35,131.21,119.28
+2024-07-18,Highland Vegetables,"Carrots, Local",kg,103.83,126.91,115.37
+2024-07-25,Highland Vegetables,"Carrots, Local",kg,103.0,125.88,114.44
+2024-08-01,Highland Vegetables,"Carrots, Local",kg,110.52,135.08,122.8
+2024-08-08,Highland Vegetables,"Carrots, Local",kg,120.73,147.55,134.14
+2024-08-15,Highland Vegetables,"Carrots, Local",kg,119.53,146.09,132.81
+2024-08-22,Highland Vegetables,"Carrots, Local",kg,130.81,159.87,145.34
+2024-08-29,Highland Vegetables,"Carrots, Local",kg,131.51,160.73,146.12
+2024-09-05,Highland Vegetables,"Carrots, Local",kg,142.73,174.45,158.59
+2024-09-12,Highland Vegetables,"Carrots, Local",kg,142.44,174.1,158.27
+2024-09-19,Highland Vegetables,"Carrots, Local",kg,143.47,175.35,159.41
+2024-09-26,Highland Vegetables,"Carrots, Local",kg,145.92,178.34,162.13
+2024-10-03,Highland Vegetables,"Carrots, Local",kg,168.28,205.68,186.98
+2024-10-10,Highland Vegetables,"Carrots, Local",kg,174.63,213.43,194.03
+2024-10-17,Highland Vegetables,"Carrots, Local",kg,168.8,206.31,187.55
+2024-10-24,Highland Vegetables,"Carrots, Local",kg,175.79,214.85,195.32
+2024-10-31,Highland Vegetables,"Carrots, Local",kg,172.31,210.59,191.45
+2024-11-07,Highland Vegetables,"Carrots, Local",kg,167.8,205.08,186.44
+2024-11-14,Highland Vegetables,"Carrots, Local",kg,173.91,212.55,193.23
+2024-11-21,Highland Vegetables,"Carrots, Local",kg,173.16,211.64,192.4
+2024-11-28,Highland Vegetables,"Carrots, Local",kg,174.26,212.98,193.62
+2024-12-05,Highland Vegetables,"Carrots, Local",kg,173.22,211.72,192.47
+2024-12-12,Highland Vegetables,"Carrots, Local",kg,174.65,213.47,194.06
+2024-12-19,Highland Vegetables,"Carrots, Local",kg,176.76,216.04,196.4
+2024-12-26,Highland Vegetables,"Carrots, Local",kg,160.84,196.58,178.71
+2025-01-02,Highland Vegetables,"Carrots, Local",kg,164.54,201.1,182.82
+2025-01-09,Highland Vegetables,"Carrots, Local",kg,156.31,191.05,173.68
+2025-01-16,Highland Vegetables,"Carrots, Local",kg,145.48,177.8,161.64
+2025-01-23,Highland Vegetables,"Carrots, Local",kg,144.14,176.18,160.16
+2025-01-30,Highland Vegetables,"Carrots, Local",kg,143.79,175.75,159.77
+2025-02-06,Highland Vegetables,"Carrots, Local",kg,138.58,169.38,153.98
+2025-02-13,Highland Vegetables,"Carrots, Local",kg,143.13,174.93,159.03
+2025-02-20,Highland Vegetables,"Carrots, Local",kg,134.14,163.94,149.04
+2025-02-27,Highland Vegetables,"Carrots, Local",kg,131.21,160.37,145.79
+2025-03-06,Highland Vegetables,"Carrots, Local",kg,127.42,155.74,141.58
+2025-03-13,Highland Vegetables,"Carrots, Local",kg,126.88,155.08,140.98
+2025-03-20,Highland Vegetables,"Carrots, Local",kg,128.31,156.83,142.57
+2025-03-27,Highland Vegetables,"Carrots, Local",kg,122.57,149.81,136.19
+2025-04-03,Highland Vegetables,"Carrots, Local",kg,126.69,154.85,140.77
+2025-04-10,Highland Vegetables,"Carrots, Local",kg,127.22,155.49,141.35
+2025-04-17,Highland Vegetables,"Carrots, Local",kg,117.08,143.1,130.09
+2025-04-24,Highland Vegetables,"Carrots, Local",kg,107.52,131.42,119.47
+2025-05-01,Highland Vegetables,"Carrots, Local",kg,107.87,131.85,119.86
+2025-05-08,Highland Vegetables,"Carrots, Local",kg,107.28,131.12,119.2
+2025-05-15,Highland Vegetables,"Carrots, Local",kg,107.33,131.19,119.26
+2025-05-22,Highland Vegetables,"Carrots, Local",kg,107.81,131.77,119.79
+2025-05-29,Highland Vegetables,"Carrots, Local",kg,109.58,133.94,121.76
+2025-06-05,Highland Vegetables,"Carrots, Local",kg,115.12,140.7,127.91
+2025-06-12,Highland Vegetables,"Carrots, Local",kg,110.27,134.77,122.52
+2025-06-19,Highland Vegetables,"Carrots, Local",kg,105.34,128.75,117.05
+2025-06-26,Highland Vegetables,"Carrots, Local",kg,101.02,123.46,112.24
+2025-07-03,Highland Vegetables,"Carrots, Local",kg,103.09,125.99,114.54
+2025-07-10,Highland Vegetables,"Carrots, Local",kg,109.8,134.2,122.0
+2025-07-17,Highland Vegetables,"Carrots, Local",kg,108.44,132.54,120.49
+2025-07-24,Highland Vegetables,"Carrots, Local",kg,97.53,119.21,108.37
+2025-07-31,Highland Vegetables,"Carrots, Local",kg,90.9,111.1,101.0
+2025-08-07,Highland Vegetables,"Carrots, Local",kg,88.06,107.62,97.84
+2025-08-14,Highland Vegetables,"Carrots, Local",kg,86.31,105.49,95.9
+2025-08-21,Highland Vegetables,"Carrots, Local",kg,85.12,104.04,94.58
+2025-08-28,Highland Vegetables,"Carrots, Local",kg,85.59,104.61,95.1
+2025-09-04,Highland Vegetables,"Carrots, Local",kg,84.64,103.45,94.05
+2025-09-11,Highland Vegetables,"Carrots, Local",kg,88.93,108.69,98.81
+2025-09-18,Highland Vegetables,"Carrots, Local",kg,86.38,105.58,95.98
+2025-09-25,Highland Vegetables,"Carrots, Local",kg,83.13,101.61,92.37
+2025-10-02,Highland Vegetables,"Carrots, Local",kg,84.91,103.77,94.34
+2025-10-09,Highland Vegetables,"Carrots, Local",kg,79.13,96.71,87.92
+2025-10-16,Highland Vegetables,"Carrots, Local",kg,80.36,98.22,89.29
+2025-10-23,Highland Vegetables,"Carrots, Local",kg,80.49,98.37,89.43
+2025-10-30,Highland Vegetables,"Carrots, Local",kg,79.66,97.36,88.51
+2025-11-06,Highland Vegetables,"Carrots, Local",kg,85.18,104.1,94.64
+2025-11-13,Highland Vegetables,"Carrots, Local",kg,82.4,100.72,91.56
+2025-11-20,Highland Vegetables,"Carrots, Local",kg,89.89,109.87,99.88
+2025-11-27,Highland Vegetables,"Carrots, Local",kg,88.43,108.09,98.26
+2025-12-04,Highland Vegetables,"Carrots, Local",kg,82.94,101.38,92.16
+2025-12-11,Highland Vegetables,"Carrots, Local",kg,82.64,101.0,91.82
+2025-12-18,Highland Vegetables,"Carrots, Local",kg,78.17,95.55,86.86
+2025-12-25,Highland Vegetables,"Carrots, Local",kg,75.02,91.7,83.36
+2026-01-01,Highland Vegetables,"Carrots, Local",kg,75.83,92.68,84.25
+2026-01-08,Highland Vegetables,"Carrots, Local",kg,77.19,94.35,85.77
+2026-01-15,Highland Vegetables,"Carrots, Local",kg,74.55,91.11,82.83
+2026-01-22,Highland Vegetables,"Carrots, Local",kg,77.42,94.62,86.02
+2026-01-29,Highland Vegetables,"Carrots, Local",kg,81.05,99.07,90.06
+2026-02-05,Highland Vegetables,"Carrots, Local",kg,85.98,105.08,95.53
+2026-02-12,Highland Vegetables,"Carrots, Local",kg,87.6,107.06,97.33
+2026-02-19,Highland Vegetables,"Carrots, Local",kg,92.73,113.33,103.03
+2026-02-26,Highland Vegetables,"Carrots, Local",kg,84.88,103.74,94.31
+2026-03-05,Highland Vegetables,"Carrots, Local",kg,83.43,101.97,92.7
+2026-03-12,Highland Vegetables,"Carrots, Local",kg,80.06,97.86,88.96
+2026-03-19,Highland Vegetables,"Carrots, Local",kg,80.39,98.25,89.32
+2026-03-26,Highland Vegetables,"Carrots, Local",kg,78.32,95.72,87.02
+2026-04-02,Highland Vegetables,"Carrots, Local",kg,77.77,95.05,86.41
+2026-04-09,Highland Vegetables,"Carrots, Local",kg,84.75,103.59,94.17
+2026-04-16,Highland Vegetables,"Carrots, Local",kg,84.29,103.02,93.65
+2026-04-23,Highland Vegetables,"Carrots, Local",kg,86.12,105.26,95.69
+2026-04-30,Highland Vegetables,"Carrots, Local",kg,85.55,104.57,95.06
+2026-05-07,Highland Vegetables,"Carrots, Local",kg,86.23,105.39,95.81
+2026-05-14,Highland Vegetables,"Carrots, Local",kg,86.7,105.96,96.33
+2026-05-21,Highland Vegetables,"Carrots, Local",kg,88.97,108.73,98.85
+2026-05-28,Highland Vegetables,"Carrots, Local",kg,94.34,115.3,104.82
+2026-06-04,Highland Vegetables,"Carrots, Local",kg,102.27,124.99,113.63
+2026-06-11,Highland Vegetables,"Carrots, Local",kg,104.43,127.63,116.03
+2026-06-18,Highland Vegetables,"Carrots, Local",kg,108.0,132.0,120.0
+2024-06-27,Livestock Meat Products,Pork Belly (Liempo),kg,334.45,408.77,371.61
+2024-07-04,Livestock Meat Products,Pork Belly (Liempo),kg,336.28,411.01,373.65
+2024-07-11,Livestock Meat Products,Pork Belly (Liempo),kg,345.12,421.82,383.47
+2024-07-18,Livestock Meat Products,Pork Belly (Liempo),kg,353.59,432.17,392.88
+2024-07-25,Livestock Meat Products,Pork Belly (Liempo),kg,357.44,436.88,397.16
+2024-08-01,Livestock Meat Products,Pork Belly (Liempo),kg,366.09,447.45,406.77
+2024-08-08,Livestock Meat Products,Pork Belly (Liempo),kg,371.83,454.45,413.14
+2024-08-15,Livestock Meat Products,Pork Belly (Liempo),kg,382.82,467.89,425.35
+2024-08-22,Livestock Meat Products,Pork Belly (Liempo),kg,386.76,472.7,429.73
+2024-08-29,Livestock Meat Products,Pork Belly (Liempo),kg,385.46,471.12,428.29
+2024-09-05,Livestock Meat Products,Pork Belly (Liempo),kg,389.21,475.71,432.46
+2024-09-12,Livestock Meat Products,Pork Belly (Liempo),kg,367.85,449.59,408.72
+2024-09-19,Livestock Meat Products,Pork Belly (Liempo),kg,371.16,453.64,412.4
+2024-09-26,Livestock Meat Products,Pork Belly (Liempo),kg,345.19,421.91,383.55
+2024-10-03,Livestock Meat Products,Pork Belly (Liempo),kg,333.35,407.43,370.39
+2024-10-10,Livestock Meat Products,Pork Belly (Liempo),kg,335.93,410.59,373.26
+2024-10-17,Livestock Meat Products,Pork Belly (Liempo),kg,338.43,413.63,376.03
+2024-10-24,Livestock Meat Products,Pork Belly (Liempo),kg,329.67,402.93,366.3
+2024-10-31,Livestock Meat Products,Pork Belly (Liempo),kg,323.79,395.75,359.77
+2024-11-07,Livestock Meat Products,Pork Belly (Liempo),kg,331.31,404.93,368.12
+2024-11-14,Livestock Meat Products,Pork Belly (Liempo),kg,326.44,398.98,362.71
+2024-11-21,Livestock Meat Products,Pork Belly (Liempo),kg,339.48,414.92,377.2
+2024-11-28,Livestock Meat Products,Pork Belly (Liempo),kg,337.37,412.34,374.85
+2024-12-05,Livestock Meat Products,Pork Belly (Liempo),kg,337.89,412.97,375.43
+2024-12-12,Livestock Meat Products,Pork Belly (Liempo),kg,346.59,423.61,385.1
+2024-12-19,Livestock Meat Products,Pork Belly (Liempo),kg,345.03,421.71,383.37
+2024-12-26,Livestock Meat Products,Pork Belly (Liempo),kg,335.75,410.36,373.05
+2025-01-02,Livestock Meat Products,Pork Belly (Liempo),kg,332.6,406.51,369.55
+2025-01-09,Livestock Meat Products,Pork Belly (Liempo),kg,329.99,403.33,366.66
+2025-01-16,Livestock Meat Products,Pork Belly (Liempo),kg,318.9,389.76,354.33
+2025-01-23,Livestock Meat Products,Pork Belly (Liempo),kg,315.18,385.22,350.2
+2025-01-30,Livestock Meat Products,Pork Belly (Liempo),kg,308.62,377.2,342.91
+2025-02-06,Livestock Meat Products,Pork Belly (Liempo),kg,312.59,382.05,347.32
+2025-02-13,Livestock Meat Products,Pork Belly (Liempo),kg,311.21,380.37,345.79
+2025-02-20,Livestock Meat Products,Pork Belly (Liempo),kg,308.07,376.53,342.3
+2025-02-27,Livestock Meat Products,Pork Belly (Liempo),kg,306.27,374.33,340.3
+2025-03-06,Livestock Meat Products,Pork Belly (Liempo),kg,306.73,374.89,340.81
+2025-03-13,Livestock Meat Products,Pork Belly (Liempo),kg,309.86,378.72,344.29
+2025-03-20,Livestock Meat Products,Pork Belly (Liempo),kg,303.34,370.74,337.04
+2025-03-27,Livestock Meat Products,Pork Belly (Liempo),kg,296.95,362.93,329.94
+2025-04-03,Livestock Meat Products,Pork Belly (Liempo),kg,303.71,371.21,337.46
+2025-04-10,Livestock Meat Products,Pork Belly (Liempo),kg,301.62,368.64,335.13
+2025-04-17,Livestock Meat Products,Pork Belly (Liempo),kg,293.82,359.12,326.47
+2025-04-24,Livestock Meat Products,Pork Belly (Liempo),kg,297.32,363.4,330.36
+2025-05-01,Livestock Meat Products,Pork Belly (Liempo),kg,301.22,368.16,334.69
+2025-05-08,Livestock Meat Products,Pork Belly (Liempo),kg,293.44,358.66,326.05
+2025-05-15,Livestock Meat Products,Pork Belly (Liempo),kg,296.31,362.15,329.23
+2025-05-22,Livestock Meat Products,Pork Belly (Liempo),kg,302.42,369.62,336.02
+2025-05-29,Livestock Meat Products,Pork Belly (Liempo),kg,306.58,374.72,340.65
+2025-06-05,Livestock Meat Products,Pork Belly (Liempo),kg,312.54,382.0,347.27
+2025-06-12,Livestock Meat Products,Pork Belly (Liempo),kg,306.0,374.0,340.0
+2025-06-19,Livestock Meat Products,Pork Belly (Liempo),kg,310.24,379.18,344.71
+2025-06-26,Livestock Meat Products,Pork Belly (Liempo),kg,310.6,379.62,345.11
+2025-07-03,Livestock Meat Products,Pork Belly (Liempo),kg,309.85,378.71,344.28
+2025-07-10,Livestock Meat Products,Pork Belly (Liempo),kg,317.55,388.11,352.83
+2025-07-17,Livestock Meat Products,Pork Belly (Liempo),kg,329.36,402.55,365.95
+2025-07-24,Livestock Meat Products,Pork Belly (Liempo),kg,343.65,420.01,381.83
+2025-07-31,Livestock Meat Products,Pork Belly (Liempo),kg,355.0,433.9,394.45
+2025-08-07,Livestock Meat Products,Pork Belly (Liempo),kg,356.25,435.41,395.83
+2025-08-14,Livestock Meat Products,Pork Belly (Liempo),kg,360.61,440.75,400.68
+2025-08-21,Livestock Meat Products,Pork Belly (Liempo),kg,367.83,449.57,408.7
+2025-08-28,Livestock Meat Products,Pork Belly (Liempo),kg,370.11,452.35,411.23
+2025-09-04,Livestock Meat Products,Pork Belly (Liempo),kg,372.18,454.88,413.53
+2025-09-11,Livestock Meat Products,Pork Belly (Liempo),kg,379.18,463.44,421.31
+2025-09-18,Livestock Meat Products,Pork Belly (Liempo),kg,379.22,463.5,421.36
+2025-09-25,Livestock Meat Products,Pork Belly (Liempo),kg,373.9,456.98,415.44
+2025-10-02,Livestock Meat Products,Pork Belly (Liempo),kg,370.65,453.01,411.83
+2025-10-09,Livestock Meat Products,Pork Belly (Liempo),kg,374.89,458.19,416.54
+2025-10-16,Livestock Meat Products,Pork Belly (Liempo),kg,374.1,457.24,415.67
+2025-10-23,Livestock Meat Products,Pork Belly (Liempo),kg,375.53,458.99,417.26
+2025-10-30,Livestock Meat Products,Pork Belly (Liempo),kg,379.18,463.44,421.31
+2025-11-06,Livestock Meat Products,Pork Belly (Liempo),kg,374.67,457.93,416.3
+2025-11-13,Livestock Meat Products,Pork Belly (Liempo),kg,378.43,462.53,420.48
+2025-11-20,Livestock Meat Products,Pork Belly (Liempo),kg,379.14,463.4,421.27
+2025-11-27,Livestock Meat Products,Pork Belly (Liempo),kg,367.61,449.31,408.46
+2025-12-04,Livestock Meat Products,Pork Belly (Liempo),kg,375.88,459.4,417.64
+2025-12-11,Livestock Meat Products,Pork Belly (Liempo),kg,369.57,451.69,410.63
+2025-12-18,Livestock Meat Products,Pork Belly (Liempo),kg,355.0,433.88,394.44
+2025-12-25,Livestock Meat Products,Pork Belly (Liempo),kg,345.15,421.85,383.5
+2026-01-01,Livestock Meat Products,Pork Belly (Liempo),kg,335.74,410.34,373.04
+2026-01-08,Livestock Meat Products,Pork Belly (Liempo),kg,333.69,407.85,370.77
+2026-01-15,Livestock Meat Products,Pork Belly (Liempo),kg,329.59,402.83,366.21
+2026-01-22,Livestock Meat Products,Pork Belly (Liempo),kg,325.22,397.49,361.35
+2026-01-29,Livestock Meat Products,Pork Belly (Liempo),kg,327.24,399.96,363.6
+2026-02-05,Livestock Meat Products,Pork Belly (Liempo),kg,327.6,400.4,364.0
+2026-02-12,Livestock Meat Products,Pork Belly (Liempo),kg,327.99,400.87,364.43
+2026-02-19,Livestock Meat Products,Pork Belly (Liempo),kg,329.21,402.37,365.79
+2026-02-26,Livestock Meat Products,Pork Belly (Liempo),kg,332.05,405.83,368.94
+2026-03-05,Livestock Meat Products,Pork Belly (Liempo),kg,317.39,387.93,352.66
+2026-03-12,Livestock Meat Products,Pork Belly (Liempo),kg,314.42,384.29,349.35
+2026-03-19,Livestock Meat Products,Pork Belly (Liempo),kg,300.6,367.4,334.0
+2026-03-26,Livestock Meat Products,Pork Belly (Liempo),kg,300.69,367.51,334.1
+2026-04-02,Livestock Meat Products,Pork Belly (Liempo),kg,300.79,367.63,334.21
+2026-04-09,Livestock Meat Products,Pork Belly (Liempo),kg,307.55,375.89,341.72
+2026-04-16,Livestock Meat Products,Pork Belly (Liempo),kg,315.62,385.76,350.69
+2026-04-23,Livestock Meat Products,Pork Belly (Liempo),kg,317.85,388.49,353.17
+2026-04-30,Livestock Meat Products,Pork Belly (Liempo),kg,315.86,386.06,350.96
+2026-05-07,Livestock Meat Products,Pork Belly (Liempo),kg,320.37,391.57,355.97
+2026-05-14,Livestock Meat Products,Pork Belly (Liempo),kg,318.64,389.44,354.04
+2026-05-21,Livestock Meat Products,Pork Belly (Liempo),kg,320.45,391.67,356.06
+2026-05-28,Livestock Meat Products,Pork Belly (Liempo),kg,328.87,401.95,365.41
+2026-06-04,Livestock Meat Products,Pork Belly (Liempo),kg,327.38,400.13,363.75
+2026-06-11,Livestock Meat Products,Pork Belly (Liempo),kg,335.0,409.44,372.22
+2026-06-18,Livestock Meat Products,Pork Belly (Liempo),kg,342.0,418.0,380.0
